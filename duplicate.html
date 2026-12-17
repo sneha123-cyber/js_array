@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+                        <meta charset="UTF-8">
+                        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                        <title>Duplicate Elements</title>
+</head>
+<body>
+      <script type="text/javascript">
+        let numbers=[10,20,30,20,40,10,50,30];
+        let unique=[];
+
+        for(i=0;i<numbers.length;i++){
+        if(!unique.includes(numbers[i])){
+         unique.push(numbers[i]);
+
+        }
+        }
+       document.write("Unique Elements:" +unique);
+      </script>
+                        
+</body>
+</html>

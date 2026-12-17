@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+                        <meta charset="UTF-8">
+                        <meta name="viewport" content="width= , initial-scale=1.0">
+                        <title>Odd & Even Numbers</title>
+</head>
+<body>
+       <script type="text/javascript">
+        let numbers=[10,15,20,25,30,35,40];
+        let even=[];
+        let odd=[];
+        for( let i=0;i<numbers.length;i++){
+         if(numbers[i] %2 == 0){
+         even.push(numbers[i]);
+         }
+         else{
+          odd.push(numbers[i]);
+         }
+}
+         document.write("Original Array:" +numbers+"<br>");
+         document.write("Even numbers:" +even+"<br>");
+         document.write("Odd Numbers:" +odd+"<br>"); 
+        
+       </script>
+</body>
+</html>

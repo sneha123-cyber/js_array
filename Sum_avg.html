@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+       <meta charset="UTF-8">
+       <meta name="viewport" content="width=device-width, initial-scale=1.0">
+       <title>Document</title>
+</head>
+<body>
+       <script type="text/javascript">
+        let numbers=[1020,30,40,50];
+        let sum=0;
+        for(let i=0;i<numbers.length;i++){
+              sum=sum+numbers[i];
+        }
+        document.write("Sum:" +sum );
+        //Average of Numbers:
+         if(numbers.length>0){
+              let average=sum/numbers.length;
+              document.write("Average:" +average);
+         }else{
+              document.write("Array is Empty:");
+         }
+
+       </script>
+       
+</body>
+</html>
